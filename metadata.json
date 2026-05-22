@@ -1,0 +1,6 @@
+{
+  "name": "LAW.AI",
+  "description": "AI Legal Assistant chatbot for Indian Law & Constitution",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
